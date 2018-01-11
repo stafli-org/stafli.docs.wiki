@@ -1,7 +1,8 @@
 ## Credits
-Docker High Performance PHP Stack  
-Copyright (C) 2016 SOL-ICT  
-Luís Pedro Algarvio
+Stafli Documentation  
+Copyright (C) 2016-2017 Stafli  
+Luís Pedro Algarvio  
+This file is part of the Stafli Application Stack.
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
